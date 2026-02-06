@@ -1,12 +1,10 @@
-/* Reset */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-
-/* Page center */
 body {
     height: 100vh;
     background: linear-gradient(135deg, #667eea, #764ba2);
@@ -14,8 +12,6 @@ body {
     justify-content: center;
     align-items: center;
 }
-
-/* Form box */
 div {
     background: #fff;
     padding: 25px 30px;
@@ -23,23 +19,17 @@ div {
     border-radius: 10px;
     box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
-
-/* Heading */
 h2 {
     text-align: center;
     margin-bottom: 20px;
     color: #333;
 }
-
-/* Labels */
 label {
     display: block;
     margin-top: 10px;
     font-weight: bold;
     color: #444;
 }
-
-/* Inputs */
 input {
     width: 100%;
     padding: 8px 10px;
@@ -48,13 +38,9 @@ input {
     border: 1px solid #ccc;
     outline: none;
 }
-
-/* Input focus */
 input:focus {
     border-color: #667eea;
 }
-
-/* Button */
 button {
     width: 100%;
     margin-top: 15px;
@@ -70,8 +56,6 @@ button {
 button:hover {
     background: #5a67d8;
 }
-
-/* Create account link */
 a {
     display: block;
     text-align: center;
@@ -84,3 +68,4 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
